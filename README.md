@@ -1,4 +1,4 @@
-# Hi, I'm A. Sivasubramani 👋
+# Hi, I'm Sivasubramani 👋
 
 **Electronics and Communication Engineering (ECE) Student | Software Developer | AI & Embedded Systems Enthusiast**
 
@@ -36,7 +36,7 @@ A student performance tracking application combining marks and attendance data w
 ## Connect
 
 - **GitHub:** [@Ak-Siva](https://github.com/Ak-Siva)
-- **LinkedIn:** [A. Sivasubramani](https://www.linkedin.com/in/ak-siva-2432ab429/)
+- **LinkedIn:** [Sivasubramani](https://www.linkedin.com/in/ak-siva-2432ab429/)
 - **Email:** [ak.sivasubramani2008@gmail.com](mailto:ak.sivasubramani2008@gmail.com)
 
 ---
